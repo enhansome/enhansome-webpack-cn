@@ -102,7 +102,7 @@
                     "open_issues": 68,
                     "owner": "dwqs",
                     "repo": "blog",
-                    "stars": 3767,
+                    "stars": 3766,
                     "topics": [
                       "blog"
                     ]
@@ -290,11 +290,11 @@
                     "id": 3678731,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T19:04:51Z",
-                    "open_issues": 104,
+                    "last_commit": "2026-11-28T22:41:50Z",
+                    "open_issues": 107,
                     "owner": "webpack",
                     "repo": "webpack",
-                    "stars": 66016,
+                    "stars": 66020,
                     "topics": [
                       "amd",
                       "build-tool",
@@ -1148,7 +1148,7 @@
                 "open_issues": 2,
                 "owner": "bailicangdu",
                 "repo": "vue2-elm",
-                "stars": 40936,
+                "stars": 40932,
                 "topics": [
                   "es2015",
                   "flex",
@@ -1230,7 +1230,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:32:17.002Z",
+    "last_updated": "2026-11-28T22:47:09.822Z",
     "original_repository_info": {
       "archived": false,
       "description": "[印记中文](https://docschina.org/) - webpack 优秀中文文章",
