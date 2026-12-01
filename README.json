@@ -19,7 +19,7 @@
             "open_issues": 3,
             "owner": "webpack-china",
             "repo": "awesome-webpack-cn",
-            "stars": 3791,
+            "stars": 3790,
             "topics": [
               "angular",
               "react",
@@ -290,8 +290,8 @@
                     "id": 3678731,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T23:05:02Z",
-                    "open_issues": 111,
+                    "last_commit": "2026-12-01T07:34:42Z",
+                    "open_issues": 107,
                     "owner": "webpack",
                     "repo": "webpack",
                     "stars": 66022,
@@ -597,7 +597,7 @@
                     "open_issues": 3,
                     "owner": "chenbin92",
                     "repo": "react-redux-webpack-starter",
-                    "stars": 187,
+                    "stars": 188,
                     "topics": [
                       "babel",
                       "eslint",
@@ -883,7 +883,7 @@
                     "open_issues": 40,
                     "owner": "DDFE",
                     "repo": "DDFE-blog",
-                    "stars": 3948,
+                    "stars": 3949,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:58:08.240Z"
@@ -1057,7 +1057,7 @@
                 "open_issues": 54,
                 "owner": "PatrickJS",
                 "repo": "NG6-starter",
-                "stars": 1886,
+                "stars": 1885,
                 "topics": [
                   "angular1",
                   "angularclass",
@@ -1148,7 +1148,7 @@
                 "open_issues": 2,
                 "owner": "bailicangdu",
                 "repo": "vue2-elm",
-                "stars": 40933,
+                "stars": 40932,
                 "topics": [
                   "es2015",
                   "flex",
@@ -1230,7 +1230,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:07:12.196Z",
+    "last_updated": "2026-12-01T07:42:36.055Z",
     "original_repository_info": {
       "archived": false,
       "description": "[印记中文](https://docschina.org/) - webpack 优秀中文文章",
@@ -1242,7 +1242,7 @@
       "open_issues": 3,
       "owner": "webpack-china",
       "repo": "awesome-webpack-cn",
-      "stars": 3791,
+      "stars": 3790,
       "topics": [
         "angular",
         "react",
